@@ -1,0 +1,39 @@
+# --- Dependencies ---
+node_modules/
+.pnp
+.pnp.js
+
+# --- Env / secrets ---
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+backend/keys/
+*.pem
+
+# --- Build output ---
+dist/
+build/
+backend/dist/
+frontend/dist/
+*.tsbuildinfo
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Testing / coverage ---
+coverage/
+
+# --- Misc ---
+*.zip
+.cache/
